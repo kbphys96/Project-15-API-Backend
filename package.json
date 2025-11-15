@@ -1,0 +1,21 @@
+{
+  "name": "18-kb_naut-api-backend-pro",
+  "version": "1.0.0",
+  "description": "KBNaut Backend Api",
+  "license": "MIT",
+  "author": "KBnaut",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=production node server",
+    "dev": "nodemon server"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.11"
+  }
+}
